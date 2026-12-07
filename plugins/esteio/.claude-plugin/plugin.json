@@ -1,0 +1,14 @@
+{
+  "name": "esteio",
+  "version": "0.1.0",
+  "description": "Esteio Cloud no seu agente: deploy do GitHub, imagens e apps em um clique, logs, variáveis e domínios, com escopo por ambiente e aprovação no servidor. Esteio Cloud in your agent: deploy from GitHub, images and one-click apps, logs, variables and domains, with per-environment scopes and server-side approvals.",
+  "author": {
+    "name": "Esteio Cloud",
+    "email": "contato@esteio.cloud",
+    "url": "https://esteio.cloud"
+  },
+  "homepage": "https://esteio.cloud/agentes",
+  "repository": "https://github.com/esteiocloud/esteio-agent",
+  "license": "MIT",
+  "keywords": ["esteio", "deploy", "paas", "mcp", "brasil", "hosting"]
+}

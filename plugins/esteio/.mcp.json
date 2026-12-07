@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "esteio": {
+      "type": "http",
+      "url": "https://esteio.cloud/api/mcp"
+    }
+  }
+}

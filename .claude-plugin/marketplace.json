@@ -1,0 +1,17 @@
+{
+  "name": "esteio-agent",
+  "description": "Esteio Cloud para agentes: servidor MCP remoto (OAuth) e a skill use-esteio. Esteio Cloud for coding agents: remote MCP server (OAuth) and the use-esteio skill.",
+  "owner": {
+    "name": "Esteio Cloud",
+    "email": "contato@esteio.cloud"
+  },
+  "plugins": [
+    {
+      "name": "esteio",
+      "source": "./plugins/esteio",
+      "description": "Faça deploy, veja logs e gerencie projetos na Esteio Cloud pelo seu agente, com escopo por ambiente e aprovação no servidor. Deploy, inspect logs and manage Esteio Cloud projects from your agent, with per-environment scopes and server-side approvals.",
+      "category": "deployment",
+      "homepage": "https://esteio.cloud/agentes"
+    }
+  ]
+}
